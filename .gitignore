@@ -1,0 +1,19 @@
+# Windows temporary files
+[Tt]emp/
+[Tt]mp/
+*.tmp
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# Git files
+.git/
+
+# Node (in case they use it later)
+node_modules/
+npm-debug.log
+
+# Large assets
+assets/Creatives/**/*.pdf
+assets/Creatives/*.pdf
